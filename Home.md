@@ -17,4 +17,5 @@ Repositório da disciplina **Laboratório de Experimentação de Software** (Eng
 
 ## Releases
 
+- [v0.2.0 – Coleta em batches sem paginação](https://github.com/erica-as/lab-experimentacao-metrics-popular-repositories/releases/tag/v0.2.0)
 - [v0.1.0 – Sprint 1 (Lab01S01)](https://github.com/erica-as/lab-experimentacao-metrics-popular-repositories/releases/tag/v0.1.0)
